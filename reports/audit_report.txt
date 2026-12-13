@@ -1,0 +1,55 @@
+== 1. FILE INVENTORY ==
+files on disk: 131 (expected 10 cycles x 13 + 1 = 131 incl. mortality + drug file)
+zero-byte files: 0 []
+
+== 2. EXPECTED VARIABLES PER CYCLE (missing ones listed) ==
+1999-2000 DEMO    rows=  9965 cols=144 missing=none
+1999-2000 RXQ_RX  rows= 15643 cols= 15 missing=['RXDUSE', 'RXDDRUG', 'RXDDAYS']
+1999-2000 MCQ     rows=  9493 cols=167 missing=none
+   RXQ_RX columns 1999-2000: ['SEQN', 'RXD030', 'RXD240B', 'NHCODE', 'RXQ250', 'RXD260', 'FDACODE1', 'FDACODE2', 'FDACODE3', 'FDACODE4', 'FDACODE5', 'FDACODE6', 'RXD295', 'RXQ280', 'RXDDRGID']
+2001-2002 DEMO    rows= 11039 cols= 37 missing=none
+2001-2002 RXQ_RX  rows= 18418 cols= 14 missing=['RXDUSE', 'RXDDRUG', 'RXDDAYS']
+2001-2002 MCQ     rows= 10470 cols=148 missing=none
+2003-2004 DEMO    rows= 10122 cols= 44 missing=none
+2003-2004 RXQ_RX  rows= 18401 cols=  7 missing=none
+2003-2004 MCQ     rows=  9645 cols=154 missing=none
+2005-2006 DEMO    rows= 10348 cols= 43 missing=none
+2005-2006 RXQ_RX  rows= 18005 cols=  7 missing=none
+2005-2006 MCQ     rows=  9822 cols= 89 missing=none
+2007-2008 DEMO    rows= 10149 cols= 43 missing=none
+2007-2008 RXQ_RX  rows= 20516 cols=  7 missing=none
+2007-2008 MCQ     rows=  9666 cols= 92 missing=none
+2009-2010 DEMO    rows= 10537 cols= 43 missing=none
+2009-2010 RXQ_RX  rows= 20905 cols=  7 missing=none
+2009-2010 MCQ     rows= 10109 cols= 81 missing=none
+2011-2012 DEMO    rows=  9756 cols= 48 missing=none
+2011-2012 RXQ_RX  rows= 18704 cols=  7 missing=none
+2011-2012 MCQ     rows=  9364 cols= 92 missing=none
+2013-2014 DEMO    rows= 10175 cols= 47 missing=none
+2013-2014 RXQ_RX  rows= 20194 cols= 13 missing=none
+2013-2014 MCQ     rows=  9770 cols= 95 missing=none
+2015-2016 DEMO    rows=  9971 cols= 47 missing=none
+2015-2016 RXQ_RX  rows= 19647 cols= 13 missing=none
+2015-2016 MCQ     rows=  9575 cols= 90 missing=none
+2017-2018 DEMO    rows=  9254 cols= 46 missing=none
+2017-2018 RXQ_RX  rows= 19643 cols= 13 missing=none
+2017-2018 MCQ     rows=  8897 cols= 76 missing=none
+   RXQ_RX columns 2017-2018: ['SEQN', 'RXDUSE', 'RXDDRUG', 'RXDDRGID', 'RXQSEEN', 'RXDDAYS', 'RXDRSC1', 'RXDRSC2', 'RXDRSC3', 'RXDRSD1', 'RXDRSD2', 'RXDRSD3', 'RXDCOUNT']
+
+== 3. DRUG DICTIONARY (RXQ_DRUG) ==
+rows=1551 columns=['RXDDRGID', 'RXDDRUG', 'RXDINGFL', 'RXDDCI1A', 'RXDDCI1B', 'RXDDCI1C', 'RXDDCI2A', 'RXDDCI2B', 'RXDDCI2C', 'RXDDCI3A', 'RXDDCI3B', 'RXDDCI3C', 'RXDDCI4A', 'RXDDCI4B', 'RXDDCI4C', 'RXDICI1A', 'RXDICI1B', 'RXDICI1C', 'RXDICI2A', 'RXDICI2B', 'RXDICI2C', 'RXDICI3A', 'RXDICI3B', 'RXDICI3C', 'RXDICI4A', 'RXDICI4B', 'RXDICI4C', 'RXDICI5A', 'RXDICI5B', 'RXDICI5C', 'RXDICI6A', 'RXDICI6B', 'RXDICI6C', 'RXDDCN1A', 'RXDDCN1B', 'RXDDCN1C', 'RXDDCN2A', 'RXDDCN2B', 'RXDDCN2C', 'RXDDCN3A', 'RXDDCN3B', 'RXDDCN3C', 'RXDDCN4A', 'RXDDCN4B', 'RXDDCN4C', 'RXDICN1A', 'RXDICN1B', 'RXDICN1C', 'RXDICN2A', 'RXDICN2B', 'RXDICN2C', 'RXDICN3A', 'RXDICN3B', 'RXDICN3C', 'RXDICN4A', 'RXDICN4B', 'RXDICN4C', 'RXDICN5A', 'RXDICN5B', 'RXDICN5C', 'RXDICN6A', 'RXDICN6B', 'RXDICN6C']
+rows whose name contains 'STATIN' in RXDDRUG: 16
+first few names: ['LOVASTATIN', 'PRAVASTATIN', 'SIMVASTATIN', 'NYSTATIN', 'FLUVASTATIN', 'NYSTATIN; TRIAMCINOLONE TOPICAL', 'ATORVASTATIN', 'CERIVASTATIN']
+
+== 4. LINKED MORTALITY FILES (layout sanity check) ==
+1999-2000: rows=  9965 eligible=  5445 deaths= 1675 permth_int min/max=0.0/250.0
+2001-2002: rows= 11039 eligible=  5987 deaths= 1624 permth_int min/max=1.0/230.0
+2003-2004: rows= 10122 eligible=  5610 deaths= 1420 permth_int min/max=0.0/205.0
+2005-2006: rows= 10348 eligible=  5561 deaths= 1027 permth_int min/max=0.0/180.0
+2007-2008: rows= 10149 eligible=  6219 deaths= 1126 permth_int min/max=0.0/160.0
+2009-2010: rows= 10537 eligible=  6510 deaths=  861 permth_int min/max=1.0/135.0
+2011-2012: rows=  9756 eligible=  5849 deaths=  628 permth_int min/max=1.0/113.0
+2013-2014: rows= 10175 eligible=  6100 deaths=  467 permth_int min/max=1.0/85.0
+2015-2016: rows=  9971 eligible=  5974 deaths=  276 permth_int min/max=1.0/61.0
+2017-2018: rows=  9254 eligible=  5809 deaths=  145 permth_int min/max=1.0/37.0
+Sanity: MORTSTAT should be 0/1 only, and max follow-up should fall with later cycles (roughly 240 months for 1999-2000, roughly 24-36 for 2017-2018).

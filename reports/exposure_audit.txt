@@ -1,0 +1,62 @@
+== A. STATIN DEFINITION FROM THE DRUG DICTIONARY ==
+category-name columns searched: 30
+category names containing 'HMG': ['HMG-COA REDUCTASE INHIBITORS (STATINS)']
+drugs flagged by category: 14; by name stem: 13; either: 14
+flagged by category but NOT by name (first 10): ['HMG-COA REDUCTASE INHIBITORS - UNSPECIFIED']
+flagged by name but NOT by category (first 10): []
+
+== B. EXPOSURE CLASSIFICATION PER CYCLE (adults 40-75) ==
+
+1999-2000: weights in DEMO: ['WTINT4YR', 'WTMEC4YR', 'WTINT2YR', 'WTMEC2YR']; RXQ_RX rows=15643, unique SEQN=9965, RXDUSE counts={1.0: 9257, 2.0: 6363, 7.0: 14, nan: 7, 9.0: 2}
+   used-drug rows with no usable drug ID: 119 of 9257
+   age 40-75: n=2563 | statin users=308 | other Rx users=1305 | explicit no Rx=940 | cannot classify=10
+   statin rows=376, duration missing/refused/don't know=4, median days (valid)=730.0
+
+2001-2002: weights in DEMO: ['WTINT4YR', 'WTMEC4YR', 'WTINT2YR', 'WTMEC2YR']; RXQ_RX rows=18418, unique SEQN=11039, RXDUSE counts={1.0: 11558, 2.0: 6845, 7.0: 9, nan: 4, 9.0: 2}
+   used-drug rows with no usable drug ID: 111 of 11558
+   age 40-75: n=2753 | statin users=381 | other Rx users=1390 | explicit no Rx=978 | cannot classify=4
+   statin rows=539, duration missing/refused/don't know=12, median days (valid)=730.0
+
+2003-2004: weights in DEMO: ['WTINT2YR', 'WTMEC2YR']; RXQ_RX rows=18401, unique SEQN=10122, RXDUSE counts={1.0: 12308, 2.0: 6072, nan: 14, 7.0: 5, 9.0: 2}
+   used-drug rows with no usable drug ID: 77 of 12308
+   age 40-75: n=2582 | statin users=461 | other Rx users=1340 | explicit no Rx=775 | cannot classify=6
+   statin rows=655, duration missing/refused/don't know=12, median days (valid)=730.0
+
+2005-2006: weights in DEMO: ['WTINT2YR', 'WTMEC2YR']; RXQ_RX rows=18005, unique SEQN=10348, RXDUSE counts={1.0: 11431, 2.0: 6565, 7.0: 8, 9.0: 1}
+   used-drug rows with no usable drug ID: 62 of 11431
+   age 40-75: n=2496 | statin users=500 | other Rx users=1102 | explicit no Rx=890 | cannot classify=4
+   statin rows=719, duration missing/refused/don't know=19, median days (valid)=730.0
+
+2007-2008: weights in DEMO: ['WTINT2YR', 'WTMEC2YR']; RXQ_RX rows=20516, unique SEQN=10149, RXDUSE counts={1.0: 14759, 2.0: 5751, 9.0: 4, 7.0: 2}
+   used-drug rows with no usable drug ID: 60 of 14759
+   age 40-75: n=3327 | statin users=776 | other Rx users=1483 | explicit no Rx=1066 | cannot classify=2
+   statin rows=1109, duration missing/refused/don't know=17, median days (valid)=1095.0
+
+2009-2010: weights in DEMO: ['WTINT2YR', 'WTMEC2YR']; RXQ_RX rows=20905, unique SEQN=10537, RXDUSE counts={1.0: 14889, 2.0: 6008, 9.0: 4, 7.0: 3, nan: 1}
+   used-drug rows with no usable drug ID: 71 of 14889
+   age 40-75: n=3499 | statin users=846 | other Rx users=1469 | explicit no Rx=1182 | cannot classify=2
+   statin rows=1164, duration missing/refused/don't know=26, median days (valid)=1460.0
+
+2011-2012: weights in DEMO: ['WTINT2YR', 'WTMEC2YR']; RXQ_RX rows=18704, unique SEQN=9756, RXDUSE counts={1.0: 12957, 2.0: 5744, 7.0: 2, 9.0: 1}
+   used-drug rows with no usable drug ID: 90 of 12957
+   age 40-75: n=3069 | statin users=758 | other Rx users=1294 | explicit no Rx=1015 | cannot classify=2
+   statin rows=1020, duration missing/refused/don't know=13, median days (valid)=1095.0
+
+2013-2014: weights in DEMO: ['WTINT2YR', 'WTMEC2YR']; RXQ_RX rows=20194, unique SEQN=10175, RXDUSE counts={1.0: 14100, 2.0: 6089, 7.0: 4, 9.0: 1}
+   used-drug rows with no usable drug ID: 84 of 14100
+   age 40-75: n=3308 | statin users=843 | other Rx users=1383 | explicit no Rx=1079 | cannot classify=3
+   statin rows=1143, duration missing/refused/don't know=23, median days (valid)=1460.0
+
+2015-2016: weights in DEMO: ['WTINT2YR', 'WTMEC2YR']; RXQ_RX rows=19647, unique SEQN=9971, RXDUSE counts={1.0: 13705, 2.0: 5934, 9.0: 5, 7.0: 3}
+   used-drug rows with no usable drug ID: 117 of 13705
+   age 40-75: n=3210 | statin users=802 | other Rx users=1336 | explicit no Rx=1070 | cannot classify=2
+   statin rows=1094, duration missing/refused/don't know=21, median days (valid)=1825.0
+
+2017-2018: weights in DEMO: ['WTINT2YR', 'WTMEC2YR']; RXQ_RX rows=19643, unique SEQN=9254, RXDUSE counts={1.0: 14434, 2.0: 5198, 9.0: 6, 7.0: 5}
+   used-drug rows with no usable drug ID: 134 of 14434
+   age 40-75: n=3261 | statin users=870 | other Rx users=1360 | explicit no Rx=1022 | cannot classify=9
+   statin rows=1217, duration missing/refused/don't know=30, median days (valid)=1825.0
+
+== C. MORTALITY CODES (pooled, all eligible adults) ==
+MORTSTAT values among eligible: {0.0: 49815, 1.0: 9249}
+UCOD_LEADING among deaths: {1.0: 2406, 2.0: 2012, 3.0: 484, 4.0: 290, 5.0: 519, 6.0: 333, 7.0: 325, 8.0: 203, 9.0: 217, 10.0: 2458, nan: 2}
